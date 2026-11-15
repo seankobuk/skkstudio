@@ -30,3 +30,7 @@ jobs:
             .ruby-version
             skkstudio.code-workspace
             serve.py
+            AGENTS.md
+            CLAUDE.md
+            docs/**
+            .devin/**
