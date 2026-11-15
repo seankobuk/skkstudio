@@ -13,6 +13,10 @@ See [AGENTS.md](../../AGENTS.md) at the project root for full shared conventions
 - Edit `scss/styles.scss` only, compile to `css/styles.css`, and commit both together.
 - Compile with Dart Sass: `npx sass scss/styles.scss css/styles.css`. Don't use the Ruby `sass` on PATH (rbenv shim); its nested output format would rewrite the whole CSS file.
 
+## Commands
+
+- All reusable commands (compile, watch, preview, process checks, deploy) are listed in the Commands section of `AGENTS.md`. Whenever you use or introduce a command Sean may need again, add it there in the same change.
+
 ## Local preview
 
 - Run `python3 serve.py` (port 8787). It emulates the `.htaccess` clean URLs, so `/about` and `/services` resolve. Plain `python3 -m http.server` and opening files from Finder both break the root-relative links.

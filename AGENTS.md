@@ -30,10 +30,34 @@ docs/               Project documentation
 
 **Always edit `scss/styles.scss` and compile to `css/styles.css`.** Never edit the CSS directly.
 
-Compile command:
+---
+
+## Commands
+
+Run from the project root. **Any command that will be needed again (build, preview, deploy, maintenance) must be added to this section.**
+
 ```bash
+# Compile SCSS once (Dart Sass)
 npx sass scss/styles.scss css/styles.css
+
+# Recompile automatically on every save (leave running while editing)
+npx sass --watch scss/styles.scss:css/styles.css
+
+# Preview locally with clean URLs at http://localhost:8787
+python3 serve.py
+
+# List running Sass watchers (there should be at most one, and it should be node/npx, not ruby)
+ps -axo pid,command | grep "sass --watch" | grep -v grep
+
+# Stop all Sass watchers
+pkill -f "sass --watch"
 ```
+
+Notes:
+- Always use Dart Sass through `npx sass`. The plain `sass` on PATH is the old Ruby Sass (rbenv). Its output format is different and would rewrite the whole CSS file. If a `ruby ... sass --watch` process shows up, stop it before starting the Dart watcher.
+- The watcher stops when the Mac restarts. Start it again with the watch command above.
+- `serve.py` is for local preview only and is excluded from deploy. `python3 -m http.server` and opening files from Finder both break the root-relative links (`/about`, `/services`).
+- Deploy: pushing to `main` deploys the site via GitHub Actions. Only push when Sean asks.
 
 ---
 
