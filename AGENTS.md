@@ -25,6 +25,7 @@ css/styles.css      Compiled output — never edit directly
 js/main.js          Vanilla JS (animations, mobile nav, back-to-top)
 img/                Images
 docs/               Project documentation
+.htaccess           Clean-URL rewrites + cache headers — deployed to server, edit carefully
 .github/workflows/  CI/CD (auto-deploy on push to main)
 ```
 

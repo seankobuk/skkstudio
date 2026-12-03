@@ -22,3 +22,10 @@ DirectoryIndex index.html
   RewriteCond %{DOCUMENT_ROOT}/$1.html -f
   RewriteRule ^(.+)$ $1.html [L]
 </IfModule>
+
+# Require browsers to revalidate on every visit.
+# Unchanged files return a fast 304; changed files are picked up
+# automatically on the next page load after a deploy.
+<IfModule mod_headers.c>
+  Header set Cache-Control "no-cache"
+</IfModule>
