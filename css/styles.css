@@ -97,6 +97,7 @@ h2 {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
+  appearance: none;
   font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 1rem;
   font-weight: 500;
@@ -108,26 +109,26 @@ h2 {
   transition: background-color 0.35s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.35s cubic-bezier(0.4, 0, 0.2, 1), color 0.35s cubic-bezier(0.4, 0, 0.2, 1), transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.35s cubic-bezier(0.4, 0, 0.2, 1);
 }
 .btn--primary {
-  background-color: #2C2F35;
-  border-color: #2C2F35;
+  background-color: #222327;
+  border-color: #222327;
   color: #FFFFFF;
 }
 .btn--primary:hover {
   background-color: #1E2C38;
   border-color: #1E2C38;
   transform: translateY(-1px);
-  box-shadow: 0 4px 16px rgba(44, 47, 53, 0.22);
+  box-shadow: 0 4px 16px rgba(34, 35, 39, 0.22);
 }
 .btn--primary:active {
   transform: translateY(0);
 }
 .btn--outline {
   background-color: transparent;
-  border-color: #2C2F35;
-  color: #2C2F35;
+  border-color: #222327;
+  color: #222327;
 }
 .btn--outline:hover {
-  background-color: #2C2F35;
+  background-color: #222327;
   color: #FFFFFF;
 }
 
@@ -200,7 +201,7 @@ h2 {
   position: fixed;
   inset: 0;
   z-index: 200;
-  background-color: #2C2F35;
+  background-color: #222327;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -287,6 +288,11 @@ h2 {
   animation: navLinkIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.36s forwards;
 }
 .mobile-nav__call {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
   font-family: "Outfit", -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 2rem;
   font-weight: 500;
@@ -375,7 +381,7 @@ h2 {
   display: inline-flex;
   align-items: center;
   gap: 0.625rem;
-  color: #2C2F35;
+  color: #222327;
   margin-bottom: 1.75rem;
 }
 .hero__eyebrow::before {
@@ -500,7 +506,7 @@ h2 {
   position: relative;
   z-index: 1;
   padding: calc(6rem + 80px) 0;
-  background-color: #2C2F35;
+  background-color: #222327;
   clip-path: polygon(0 80px, 100% 0, 100% calc(100% - 80px), 0 100%);
   margin-top: 3rem;
   margin-bottom: -80px;
@@ -567,7 +573,7 @@ h2 {
   opacity: 1;
 }
 .service-card:hover .service-card__icon {
-  color: #2C2F35;
+  color: #222327;
 }
 .service-card__icon {
   color: #716b66;
@@ -681,7 +687,7 @@ h2 {
   max-width: 600px;
   margin-inline: auto;
   padding: 3rem 0;
-  background-color: #2C2F35;
+  background-color: #222327;
 }
 .coming-soon__inner {
   display: flex;
@@ -796,7 +802,7 @@ h2 {
   background-color: #F8F7F4;
 }
 .service-detail--dark {
-  background-color: #2C2F35;
+  background-color: #222327;
 }
 @media (max-width: 768px) {
   .service-detail {
@@ -903,7 +909,7 @@ h2 {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background-color: #2C2F35;
+  background-color: #222327;
 }
 .service-detail--dark .service-detail__list li {
   color: rgba(255, 255, 255, 0.8);
@@ -924,7 +930,7 @@ h2 {
 .service-detail--dark .btn--primary {
   background-color: #fff;
   border-color: #fff;
-  color: #2C2F35;
+  color: #222327;
 }
 .service-detail--dark .btn--primary:hover {
   background-color: rgba(255, 255, 255, 0.88);
@@ -954,8 +960,8 @@ h2 {
   padding-bottom: 0.5rem;
 }
 .music-links__site:hover {
-  color: #2C2F35;
-  border-color: #2C2F35;
+  color: #222327;
+  border-color: #222327;
 }
 .music-links__social {
   list-style: none;
@@ -1198,7 +1204,7 @@ h2 {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #2C2F35;
+  background-color: #222327;
   color: #fff;
   border-radius: 50%;
   opacity: 0;

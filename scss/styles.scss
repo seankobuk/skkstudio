@@ -14,7 +14,8 @@ $color-text-muted:    #716b66;
 $color-border:        #E3DFD9;
 $color-border-light:  #FFFFFF;
 //$color-accent:        #2B3A47;
-$color-accent:        #2C2F35;
+//$color-accent:        #2C2F35;
+$color-accent:      #222327;
 
 $color-accent-hover:  #1E2C38;
 $color-accent-tint:   #EEF0F2;
@@ -166,6 +167,7 @@ h2 {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
+  appearance: none;
   font-family: $font-body;
   font-size: 1rem;
   font-weight: 500;
@@ -370,6 +372,11 @@ h2 {
   }
 
   &__call {
+    appearance: none;
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
     font-family: $font-display;
     font-size: 2rem;
     font-weight: 500;

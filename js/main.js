@@ -95,6 +95,16 @@
   })();
 
   // ——————————————————————————————————————————
+  // Call buttons — the number is base64-encoded and only
+  // decoded on tap so it never appears in the markup
+  // ——————————————————————————————————————————
+  document.querySelectorAll('.js-call').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      window.location.href = 'tel:' + atob('KzE0MTMyNDg3MTY0');
+    });
+  });
+
+  // ——————————————————————————————————————————
   // Reveal on scroll — IntersectionObserver
   // ——————————————————————————————————————————
   var reveals = document.querySelectorAll('.reveal');
