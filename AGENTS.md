@@ -163,8 +163,8 @@ A radial gradient is applied to `body` via `background-image`. It is:
 
 ## Git Workflow
 
-- **Commit directly to `main`** for routine changes (copy edits, style tweaks, single-file fixes)
-- **Open a PR** when making structural changes, touching core templates, or when the change touches multiple files in ways that are hard to reverse
+- **Commit directly to `main`** — no PRs, this is a solo project
+- **Push only when Sean asks** — pushing to `main` triggers the GitHub Actions deploy, so a push goes live in production within seconds. Preview locally with `python3 serve.py` before pushing.
 - Always compile SCSS before committing CSS changes
 - Commit `scss/styles.scss` and `css/styles.css` together
 
